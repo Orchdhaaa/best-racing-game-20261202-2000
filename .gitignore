@@ -5,3 +5,6 @@ kit/
 kit.tar.gz
 competition.json
 requirements.json
+muse-usage.jsonl
+muse-prompt.txt
+transcripts.tar.gz
