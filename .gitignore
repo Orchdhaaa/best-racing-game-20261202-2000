@@ -1,0 +1,7 @@
+out/
+out2/
+scratch-*.mjs
+kit/
+kit.tar.gz
+competition.json
+requirements.json
